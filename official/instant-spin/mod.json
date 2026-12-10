@@ -2,7 +2,7 @@
   "id": "instant-spin",
   "name": "Instant Spin",
   "version": "1.1.0",
-  "license": "MIT",
+  "license": "AGPL-3.0-or-later",
   "links": { "source": "https://github.com/Project-Haunter/haunter-mods/tree/main/official/instant-spin" },
   "description": "Spins the PokéStop and gym photo disc as soon as it opens.",
   "sdk": 1,

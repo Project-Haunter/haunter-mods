@@ -2,7 +2,7 @@
   "id": "advanced-throw",
   "name": "Advanced Throw",
   "version": "1.1.0",
-  "license": "MIT",
+  "license": "AGPL-3.0-or-later",
   "links": { "source": "https://github.com/Project-Haunter/haunter-mods/tree/main/official/advanced-throw" },
   "description": "100% Hit, Guaranteed Curveball and a guaranteed Excellent / Great / Nice throw, sent to the server as a real throw.",
   "sdk": 1,

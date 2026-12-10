@@ -2,7 +2,7 @@
   "id": "example-sdk5",
   "name": "Example: HDK 5 tour",
   "version": "1.0.0",
-  "license": "MIT",
+  "license": "AGPL-3.0-or-later",
   "links": { "source": "https://github.com/Project-Haunter/haunter-mods/tree/main/examples/example-sdk5" },
   "description": "Template showing the HDK 4-5 features: server events, cloud values, settings, languages, assets, core events, mod routes.",
   "sdk": 5,

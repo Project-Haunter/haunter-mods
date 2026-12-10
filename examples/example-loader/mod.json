@@ -2,7 +2,7 @@
   "id": "example-loader",
   "name": "Example: Mod Loader Tour",
   "version": "1.0.0",
-  "license": "MIT",
+  "license": "AGPL-3.0-or-later",
   "links": { "source": "https://github.com/Project-Haunter/haunter-mods/tree/main/examples/example-loader" },
   "description": "Template mod for the HDK 3 mod-loader features: game classes by name (m.type, m.obj), Harmony-style patches (m.patch), Unity objects made from scratch (m.unity, node.create) and the free layer above the game (m.ui.layer).",
   "sdk": 3,

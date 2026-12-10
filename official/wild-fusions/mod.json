@@ -2,7 +2,7 @@
   "id": "wild-fusions",
   "name": "Wild Fusions",
   "version": "1.0.1",
-  "license": "MIT",
+  "license": "AGPL-3.0-or-later",
   "links": { "source": "https://github.com/Project-Haunter/haunter-mods/tree/main/official/wild-fusions" },
   "description": "Rare wild fused Pokémon (Necrozma Dusk Mane / Dawn Wings, Kyurem Black / White). Caught, they split back to their normal form with the game's \"Oh?\" reveal; the catch also gives Fusion candy of the species.",
   "sdk": 5,

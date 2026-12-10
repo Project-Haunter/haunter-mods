@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Says good luck at the start of each encounter.",
   "sdk": 8,
-  "license": "MIT",
+  "license": "AGPL-3.0-or-later",
   "links": { "source": "https://github.com/your-name/your-fork" },
   "store": { "default": false, "author": "your-name", "category": "Fun" },
   "client": {

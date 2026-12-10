@@ -2,7 +2,7 @@
   "id": "encounter-insight",
   "name": "Encounter Insight",
   "version": "1.0.0",
-  "license": "MIT",
+  "license": "AGPL-3.0-or-later",
   "links": { "source": "https://github.com/Project-Haunter/haunter-mods/tree/main/examples/encounter-insight" },
   "description": "Example mod. During an encounter, shows what only the server knows: species missing from your Pokédex, whether this one beats your best IV, and how many trainers of the server own one. Server-delivered: no APK update needed.",
   "sdk": 1,

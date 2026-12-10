@@ -57,6 +57,9 @@ anywhere but the game server, or harm the player's account.
 
 ## Licence
 
-The mods in this repository are under the MIT licence (see [LICENSE](LICENSE)) unless a mod's
-`mod.json` names another one. The game engine the mods run on (the HDK) is not part of this
-repository.
+The mods in this repository are under the **GNU AGPL v3 or later** (see [LICENSE](LICENSE)),
+with an [additional permission](LICENSE-EXCEPTION.md) to run them inside Project Haunter, unless
+a mod's `mod.json` names another licence. In short: you may reuse and change the code, but a
+mod you build on it and share (or run for others on a server) must be published under the same
+licence, with its source. The game engine the mods run on (the HDK) is not part of this
+repository and is not covered.

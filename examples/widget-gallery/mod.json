@@ -2,7 +2,7 @@
   "id": "widget-gallery",
   "name": "Example: Game Widgets",
   "version": "1.1.0",
-  "license": "MIT",
+  "license": "AGPL-3.0-or-later",
   "links": { "source": "https://github.com/Project-Haunter/haunter-mods/tree/main/examples/widget-gallery" },
   "description": "Gallery of the game's own widgets made by a mod (HDK 7): buttons, Pokémon icons, stat and XP bars, switches, sliders, lists, candies and rewards, all copies of the game's real UI.",
   "sdk": 7,

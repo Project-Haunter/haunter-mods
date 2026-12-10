@@ -2,7 +2,7 @@
   "id": "storage-iv",
   "name": "Storage IV",
   "version": "1.1.0",
-  "license": "MIT",
+  "license": "AGPL-3.0-or-later",
   "links": { "source": "https://github.com/Project-Haunter/haunter-mods/tree/main/official/storage-iv" },
   "description": "Shows IV %, Atk/Def/Sta and level in the Pokémon storage grid and detail sheet (display only, nicknames are not changed).",
   "sdk": 1,

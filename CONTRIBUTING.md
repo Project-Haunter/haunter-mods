@@ -41,5 +41,10 @@ The server enforces the first four; the review checks the rest.
 The team reads every line. Expect questions on what each hook does. A mod can be removed later
 if it breaks after a game update or turns out to harm players; you can always send a fix.
 
-By opening a pull request you agree that your mod is published under the licence named in its
-`mod.json` (MIT when none is named).
+## Licence
+
+By opening a pull request you agree that your mod is published under the GNU AGPL v3 or later
+with the [additional permission](LICENSE-EXCEPTION.md) that lets Project Haunter run it, and you
+confirm the code is yours to give (no code copied from a source whose licence does not allow
+it). Set `"license": "AGPL-3.0-or-later"` in `mod.json`. Another licence is possible only if it
+allows the same use; ask in the pull request.

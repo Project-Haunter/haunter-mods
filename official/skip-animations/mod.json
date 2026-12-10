@@ -2,7 +2,7 @@
   "id": "skip-animations",
   "name": "Skip Animations",
   "version": "1.1.0",
-  "license": "MIT",
+  "license": "AGPL-3.0-or-later",
   "links": { "source": "https://github.com/Project-Haunter/haunter-mods/tree/main/official/skip-animations" },
   "description": "Speeds up cutscenes (8x), gift animations (10x) and clicks through Team Rocket dialogues.",
   "sdk": 1,
