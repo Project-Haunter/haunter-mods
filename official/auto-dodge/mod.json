@@ -1,0 +1,24 @@
+{
+  "id": "auto-dodge",
+  "name": "Auto Dodge",
+  "version": "1.1.0",
+  "license": "MIT",
+  "links": { "source": "https://github.com/Project-Haunter/haunter-mods/tree/main/official/auto-dodge" },
+  "description": "Dodges every enemy attack in raids and gyms.",
+  "sdk": 1,
+  "enabled_by_default": true,
+  "store": {
+    "default": true,
+    "author": "Project Haunter",
+    "category": "Battle"
+  },
+  "client": {
+    "file": "client.js",
+    "delivery": "server",
+    "kind": "toggle",
+    "section": "CAPTURE & FIELD",
+    "label": "Auto Dodge (Raids & Gyms)",
+    "key": "__haunterAutoDodge",
+    "default": false
+  }
+}

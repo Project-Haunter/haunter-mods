@@ -1,0 +1,24 @@
+{
+  "id": "new-catch-screen",
+  "name": "New Catch Screen",
+  "version": "1.1.0",
+  "license": "MIT",
+  "links": { "source": "https://github.com/Project-Haunter/haunter-mods/tree/main/official/new-catch-screen" },
+  "description": "Turns on the game's immersive catch summary screen.",
+  "sdk": 1,
+  "enabled_by_default": true,
+  "store": {
+    "default": true,
+    "author": "Project Haunter",
+    "category": "Interface"
+  },
+  "client": {
+    "file": "client.js",
+    "delivery": "server",
+    "kind": "toggle",
+    "section": "CAPTURE & FIELD",
+    "label": "New Catch Screen",
+    "key": "__haunterNewCatchScreen",
+    "default": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "skip-animations",
+  "name": "Skip Animations",
+  "version": "1.1.0",
+  "license": "MIT",
+  "links": { "source": "https://github.com/Project-Haunter/haunter-mods/tree/main/official/skip-animations" },
+  "description": "Speeds up cutscenes (8x), gift animations (10x) and clicks through Team Rocket dialogues.",
+  "sdk": 1,
+  "enabled_by_default": true,
+  "store": {
+    "default": true,
+    "author": "Project Haunter",
+    "category": "Interface"
+  },
+  "client": {
+    "file": "client.js",
+    "delivery": "server",
+    "kind": "toggle",
+    "section": "CAPTURE & FIELD",
+    "toggles": [
+      {
+        "key": "__haunterSkipAnim",
+        "label": "Skip Animations (8x Cutscenes)",
+        "default": false
+      },
+      {
+        "key": "__haunterSkipGift",
+        "label": "Skip Gift Animations",
+        "default": false
+      },
+      {
+        "key": "__haunterSkipRocket",
+        "label": "Skip Team Rocket Dialogues",
+        "default": false
+      }
+    ]
+  }
+}

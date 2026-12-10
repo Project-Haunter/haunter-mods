@@ -1,0 +1,24 @@
+{
+  "id": "storage-iv",
+  "name": "Storage IV",
+  "version": "1.1.0",
+  "license": "MIT",
+  "links": { "source": "https://github.com/Project-Haunter/haunter-mods/tree/main/official/storage-iv" },
+  "description": "Shows IV %, Atk/Def/Sta and level in the Pokémon storage grid and detail sheet (display only, nicknames are not changed).",
+  "sdk": 1,
+  "enabled_by_default": true,
+  "store": {
+    "default": true,
+    "author": "Project Haunter",
+    "category": "Information"
+  },
+  "client": {
+    "file": "client.js",
+    "delivery": "server",
+    "kind": "toggle",
+    "section": "CAPTURE & FIELD",
+    "label": "Storage IV (Auto-Rename)",
+    "key": "__haunterStorageIv",
+    "default": false
+  }
+}

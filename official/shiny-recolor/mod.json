@@ -1,0 +1,28 @@
+{
+  "id": "shiny-recolor",
+  "name": "Shiny Recolor",
+  "version": "1.1.0",
+  "license": "MIT",
+  "links": { "source": "https://github.com/Project-Haunter/haunter-mods/tree/main/official/shiny-recolor" },
+  "description": "Gives a shiny look to the Pokémon the game has no shiny model for (Volcanion, Cosmog, Marshadow, Kubfu, Zarude...): their 3D model and icon are recolored with a hue shift when the server makes them shiny.",
+  "sdk": 8,
+  "enabled_by_default": true,
+  "store": {
+    "default": false,
+    "author": "Project Haunter",
+    "category": "Visual"
+  },
+  "config": {
+    "hue": 150,
+    "hues": {}
+  },
+  "client": {
+    "file": "client.js",
+    "delivery": "server",
+    "kind": "toggle",
+    "section": "CAPTURE & FIELD",
+    "label": "Shiny Recolor",
+    "key": "__haunterShinyRecolor",
+    "default": true
+  }
+}

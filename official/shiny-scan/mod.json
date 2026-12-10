@@ -1,0 +1,24 @@
+{
+  "id": "shiny-scan",
+  "name": "Shiny Scan",
+  "version": "1.1.0",
+  "license": "MIT",
+  "links": { "source": "https://github.com/Project-Haunter/haunter-mods/tree/main/official/shiny-scan" },
+  "description": "Shows wild shinies on the map; off, they stay hidden until the encounter as in the real game.",
+  "sdk": 1,
+  "enabled_by_default": true,
+  "store": {
+    "default": true,
+    "author": "Project Haunter",
+    "category": "Information"
+  },
+  "client": {
+    "file": "client.js",
+    "delivery": "server",
+    "kind": "toggle",
+    "section": "CAPTURE & FIELD",
+    "label": "Shiny Scan (Show on Map)",
+    "key": "__haunterShinyOnMap",
+    "default": false
+  }
+}

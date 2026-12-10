@@ -1,0 +1,8 @@
+{
+  "pokemon": [
+    { "species": 25, "shiny": false, "image": "pikachu_body.png", "icon": "pikachu_icon.png" },
+    { "species": 25, "shiny": true, "hue": 200 },
+    { "species": 94, "gray": true, "brightness": 1.25, "contrast": 1.2 },
+    { "species": 26, "form": "RAICHU_ALOLA", "tint": "#a0c8ff" }
+  ]
+}

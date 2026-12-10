@@ -1,0 +1,24 @@
+{
+  "id": "new-raid-ui",
+  "name": "New Raid UI & Topper",
+  "version": "1.1.0",
+  "license": "MIT",
+  "links": { "source": "https://github.com/Project-Haunter/haunter-mods/tree/main/official/new-raid-ui" },
+  "description": "Turns on the new battle topper and the social planner's nearby menu.",
+  "sdk": 1,
+  "enabled_by_default": true,
+  "store": {
+    "default": true,
+    "author": "Project Haunter",
+    "category": "Interface"
+  },
+  "client": {
+    "file": "client.js",
+    "delivery": "server",
+    "kind": "toggle",
+    "section": "CAPTURE & FIELD",
+    "label": "New Raid UI & Topper",
+    "key": "__haunterNewRaidUi",
+    "default": false
+  }
+}

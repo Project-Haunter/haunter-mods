@@ -1,0 +1,16 @@
+{
+  "id": "my-first-mod",
+  "name": "My First Mod",
+  "version": "1.0.0",
+  "description": "Says good luck at the start of each encounter.",
+  "sdk": 8,
+  "license": "MIT",
+  "links": { "source": "https://github.com/your-name/your-fork" },
+  "store": { "default": false, "author": "your-name", "category": "Fun" },
+  "client": {
+    "kind": "toggle",
+    "section": "FUN",
+    "label": "Good Luck Toast",
+    "default": true
+  }
+}

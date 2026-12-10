@@ -1,0 +1,48 @@
+{
+  "id": "advanced-throw",
+  "name": "Advanced Throw",
+  "version": "1.1.0",
+  "license": "MIT",
+  "links": { "source": "https://github.com/Project-Haunter/haunter-mods/tree/main/official/advanced-throw" },
+  "description": "100% Hit, Guaranteed Curveball and a guaranteed Excellent / Great / Nice throw, sent to the server as a real throw.",
+  "sdk": 1,
+  "enabled_by_default": true,
+  "store": {
+    "default": true,
+    "author": "Project Haunter",
+    "category": "Capture"
+  },
+  "client": {
+    "file": "client.js",
+    "delivery": "server",
+    "kind": "toggle",
+    "section": "ADVANCED THROW",
+    "toggles": [
+      {
+        "key": "__haunterHundredPercentHit",
+        "label": "100% Hit",
+        "default": false
+      },
+      {
+        "key": "__haunterCurveball",
+        "label": "Guaranteed Curveball",
+        "default": false
+      },
+      {
+        "key": "__haunterThrowExcellent",
+        "label": "Excellent Throw",
+        "default": false
+      },
+      {
+        "key": "__haunterThrowGreat",
+        "label": "Great Throw",
+        "default": false
+      },
+      {
+        "key": "__haunterThrowNice",
+        "label": "Nice Throw",
+        "default": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "iv-overlay",
+  "name": "Encounter IV Overlay",
+  "version": "1.1.0",
+  "license": "MIT",
+  "description": "Shows IV %, level and Atk/Def/Sta in the encounter nameplate.",
+  "sdk": 1,
+  "enabled_by_default": true,
+  "links": {
+    "source": "https://github.com/Project-Haunter/haunter-mods/tree/main/official/iv-overlay",
+    "discord": "https://discord.gg/VyPJs5Ftg7"
+  },
+  "store": {
+    "default": true,
+    "author": "Project Haunter",
+    "category": "Information"
+  },
+  "client": {
+    "file": "client.js",
+    "delivery": "server",
+    "kind": "toggle",
+    "section": "CAPTURE & FIELD",
+    "label": "Encounter IV Overlay",
+    "key": "__haunterIvOverlay",
+    "default": false
+  }
+}

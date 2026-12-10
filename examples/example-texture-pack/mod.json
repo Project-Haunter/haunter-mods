@@ -1,0 +1,19 @@
+{
+  "id": "example-texture-pack",
+  "name": "Example: Texture Pack",
+  "version": "1.0.0",
+  "license": "MIT",
+  "links": { "source": "https://github.com/Project-Haunter/haunter-mods/tree/main/examples/example-texture-pack" },
+  "description": "Template texture pack (sdk 8): a pink Pikachu drawn in PNG (model and icon), plus recolors declared in assets/textures.json.",
+  "sdk": 8,
+  "enabled_by_default": false,
+  "client": {
+    "file": "client.js",
+    "delivery": "server",
+    "kind": "toggle",
+    "section": "EXAMPLES",
+    "label": "Texture Pack",
+    "key": "__haunterModExampleTexturePack",
+    "default": false
+  }
+}

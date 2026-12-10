@@ -1,0 +1,24 @@
+{
+  "id": "example-hello",
+  "name": "Example: Hello Encounter",
+  "version": "1.0.0",
+  "license": "MIT",
+  "links": { "source": "https://github.com/Project-Haunter/haunter-mods/tree/main/examples/example-hello" },
+  "description": "Template mod. Server route + server-delivered client toggle that greets you at each encounter.",
+  "sdk": 2,
+  "enabled_by_default": false,
+  "client": {
+    "file": "client.js",
+    "delivery": "server",
+    "kind": "toggle",
+    "section": "EXAMPLES",
+    "label": "Hello Encounter",
+    "default": false
+  },
+  "server": {
+    "module": "server.py"
+  },
+  "config": {
+    "greeting": "Hello trainer"
+  }
+}
