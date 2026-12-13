@@ -267,10 +267,13 @@ declare namespace Haunter {
     pixels?(rgba: Uint8Array, width: number, height: number): void;
     /** Replaces every model texture (models with one texture). */
     image?: string;
-    /** Replaces model textures by name (names from m.textures.dump). */
+    /** Replaces model textures by name (names from m.textures.dump): any texture of the materials (_MainTex, _LayerMap, _FaceTex, _IrisTex...). */
     images?: Record<string, string>;
     /** Replaces the icon; false: keep the game's icon. */
     icon?: string | false;
+    /** Material colours (shader values 0..1, as dump() writes them in info.json): { "_cAmbn": [r, g, b, a] }
+     *  for every material, { "Body01._cAmbn": "#ff8800" } for one. */
+    colors?: Record<string, [number, number, number, number?] | [number, number, number] | string>;
     /** Also change the particle effects (Pikachu's sparks...). */
     effects?: boolean;
   }
@@ -500,7 +503,7 @@ declare namespace Haunter {
       recolor(textureOrSprite: Obj | NativePtr, look: TextureLook): Obj;
       /** Writes a Pokémon's textures and icon as PNG files ('pm25', 'pm25.s', 'pm26.fALOLA') to
        * Android/data/com.project.haunter/files/texture-dump/<address>/ (with info.json). */
-      dump(address: string, opts?: { effects?: boolean }): { dir: string; files: Array<{ file: string; texture?: string; icon?: boolean; width: number; height: number; renderer?: string }> };
+      dump(address: string, opts?: { effects?: boolean; all?: boolean }): { dir: string; files: Array<{ file: string; texture?: string; property?: string; icon?: boolean; width: number; height: number; renderer?: string }> };
       state(): { rules: number; live: number; models: number; icons: number };
     };
     readonly lang: string;
