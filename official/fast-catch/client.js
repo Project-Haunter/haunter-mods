@@ -22,19 +22,40 @@ function stateOr(s) {
   return (s && !s.isNull()) ? s : (currentState || lastState);
 }
 
+function restoreMapHudAfterFastCatch() {
+  try { globalThis.__haunterInEncounter = false; } catch (_) {}
+  try {
+    if (typeof globalThis.LIBRE_HUD_BLOCK === 'function') globalThis.LIBRE_HUD_BLOCK('haunter-encounter', false);
+  } catch (_) {}
+  try {
+    if (typeof globalThis.__haunterRestorePlayerHud === 'function') globalThis.__haunterRestorePlayerHud();
+    const now = Date.now();
+    globalThis.__haunterHudRestoreQueue = [now + 150, now + 400, now + 800, now + 1500];
+  } catch (_) {}
+  try {
+    if (globalThis.__haunterJoystick === true && typeof globalThis.__haunterSetJoystickVisible === 'function') {
+      globalThis.__haunterSetJoystickVisible(true);
+    }
+  } catch (_) {}
+}
+
 function exitEncounter(state) {
   const s = stateOr(state);
   if (!s || s.isNull()) return;
   try { deselectItems(s, native.ptr(0)); } catch (_) {}
   try {
     runAway(s, native.ptr(0));
+    restoreMapHudAfterFastCatch();
     return;
   } catch (e) {
     m.log('RunAway error: ' + e);
   }
   try {
     const gui = s.add(0x298).readPointer();
-    if (!gui.isNull()) clickRunAway(gui, native.ptr(0));
+    if (!gui.isNull()) {
+      clickRunAway(gui, native.ptr(0));
+      restoreMapHudAfterFastCatch();
+    }
   } catch (e) {
     m.log('ClickRunAway fallback failed: ' + e);
   }
